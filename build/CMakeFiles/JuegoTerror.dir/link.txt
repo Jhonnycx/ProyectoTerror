@@ -1,0 +1,3 @@
+C:\mingw64\bin\cmake.exe -E rm -f CMakeFiles\JuegoTerror.dir/objects.a
+C:\mingw64\bin\ar.exe qc CMakeFiles\JuegoTerror.dir/objects.a @CMakeFiles\JuegoTerror.dir\objects1.rsp
+C:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\JuegoTerror.dir/objects.a -Wl,--no-whole-archive -o JuegoTerror.exe -Wl,--out-implib,libJuegoTerror.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\JuegoTerror.dir\linkLibs.rsp

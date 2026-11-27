@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/JuegoTerror.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\JuegoTerror.dir\\src\\Framebuffer.cpp.obj -c \"C:\\Users\\HUAWEI\\OneDrive - Universidad de Guanajuato\\Documents\\ProyectoTerror\\src\\Framebuffer.cpp\"",
+  "file": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/src/Framebuffer.cpp",
+  "output": "CMakeFiles/JuegoTerror.dir/src/Framebuffer.cpp.obj"
+},
+{
+  "directory": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/JuegoTerror.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\JuegoTerror.dir\\src\\Grid.cpp.obj -c \"C:\\Users\\HUAWEI\\OneDrive - Universidad de Guanajuato\\Documents\\ProyectoTerror\\src\\Grid.cpp\"",
+  "file": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/src/Grid.cpp",
+  "output": "CMakeFiles/JuegoTerror.dir/src/Grid.cpp.obj"
+},
+{
+  "directory": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/JuegoTerror.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\JuegoTerror.dir\\src\\main.cpp.obj -c \"C:\\Users\\HUAWEI\\OneDrive - Universidad de Guanajuato\\Documents\\ProyectoTerror\\src\\main.cpp\"",
+  "file": "C:/Users/HUAWEI/OneDrive - Universidad de Guanajuato/Documents/ProyectoTerror/src/main.cpp",
+  "output": "CMakeFiles/JuegoTerror.dir/src/main.cpp.obj"
+}
+]
